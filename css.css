@@ -1,0 +1,25 @@
+body {
+    width: 600px;
+    margin: 0 auto;
+    background-color: beige;
+    padding: 0 20px 20px 20px;
+    border: 5px solid black;
+}
+
+h1 {
+    text-align: center;
+}
+
+button {
+    display: flex;
+    position: relative;
+    margin: auto;
+    top: 6px;
+}
+
+input  {
+    display: flex;
+    position: relative;
+    margin: auto;
+    color: darkred;
+}
